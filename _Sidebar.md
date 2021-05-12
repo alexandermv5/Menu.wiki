@@ -1,5 +1,5 @@
 #### Agendador de visitas - Java
-*[Requerimientos](Requerimientos)
+*[Requerimientos](Requerimiento)
 -
-*[Listado de Casos de Uso](Casos-de-Uso)
+*[Listado de Casos de Uso](Caso-de-Uso)
 -
