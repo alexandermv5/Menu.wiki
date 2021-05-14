@@ -1,5 +1,5 @@
 ### Menu-Pedido-Factura
-las diversas opciones a base de datos
+__``_Aplicación generada en el lenguaje de java netbeans, la cual se trata de generar un menú, una serie de pedidos y una factura final._``__
 
 | Requerimiento | versión |
 |------|------|
