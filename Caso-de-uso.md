@@ -1,5 +1,5 @@
 ### Casos de usos
-| Código | Descripción | Prioridad |
+| Código | Descripción | Prioridad ||
 |----------------------|--------------------------|----------------------|
 | [CU01](CU01) | Generar un menú | Media | en proceso a terminar|
 | [CU02](CU02)| Información productos | alta | |
