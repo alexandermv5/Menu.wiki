@@ -1,6 +1,6 @@
 ### Casos de usos
 | Código | Descripción | Prioridad ||
-|----------------------|--------------------------|----------------------|
+|----------------------|--------------------------|----------------------|----------------------|
 | [CU01](CU01) | Generar un menú | Media | en proceso a terminar|
 | [CU02](CU02)| Información productos | alta | |
 | [CU03](CU03) |Medios de pagos  | Media | |
